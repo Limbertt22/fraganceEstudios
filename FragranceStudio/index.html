@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FRAGRANCE STUDIO - Catálogo de Decants</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-stone-50 text-stone-900 min-h-screen pb-16">
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-stone-200/60 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-xl font-bold tracking-widest text-stone-900">FRAGRANCE STUDIO</h1>
+                <p class="text-[11px] text-stone-500 uppercase tracking-widest font-semibold flex items-center gap-1">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Decants 100% Originales
+                </p>
+            </div>
+            <a href="https://wa.me/6621996836" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full flex items-center gap-2 shadow-md text-sm font-bold transition active:scale-95">
+                <i class="fab fa-whatsapp text-lg"></i> Contacto
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 mt-6">
+        <div class="flex gap-2 mb-6 overflow-x-auto pb-2 custom-scrollbar">
+            <button onclick="filtrarCatalogo('todos')" id="cat-todos" class="btn-filter bg-stone-900 text-white px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all shadow-sm">Todos</button>
+            <button onclick="filtrarCatalogo('jpg')" id="cat-jpg" class="btn-filter bg-white text-stone-600 border border-stone-200 px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all">Jean Paul Gaultier</button>
+            <button onclick="filtrarCatalogo('disenador')" id="cat-disenador" class="btn-filter bg-white text-stone-600 border border-stone-200 px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all">Otros Diseñador</button>
+            <button onclick="filtrarCatalogo('rasasi')" id="cat-rasasi" class="btn-filter bg-white text-stone-600 border border-stone-200 px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all">Línea Rasasi (Hawas)</button>
+            <button onclick="filtrarCatalogo('glacier')" id="cat-glacier" class="btn-filter bg-white text-stone-600 border border-stone-200 px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all">Glacier</button>
+            <button onclick="filtrarCatalogo('arabe')" id="cat-arabe" class="btn-filter bg-white text-stone-600 border border-stone-200 px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all">Armaf & Afnan</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="contenedor-productos"></div>
+    </main>
+
+    <footer class="mt-20 border-t border-stone-200 bg-white py-8 text-center text-xs text-stone-400">
+        <p class="font-bold tracking-wider text-stone-600 mb-1">FRAGRANCE STUDIO</p>
+        <p class="mb-4">Hermosillo, Sonora • Envíos y entregas locales</p>
+        <p>©️ 2026 Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
